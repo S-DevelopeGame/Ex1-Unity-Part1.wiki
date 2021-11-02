@@ -25,7 +25,7 @@ speed - מהירות הסיבוב של העיניים בציר הx
 
 ![Disappear](https://user-images.githubusercontent.com/58264273/139949991-8066d34d-754d-41ca-a0c4-f56409db766d.png)
 
-Is Valid - מאפשר לאקדח להופיע
+Is Valid - מאפשר לאקדח להופיע\
 Rend - גישה ל Sprite Renderer של השחקן
 
 </div>
