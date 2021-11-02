@@ -6,6 +6,8 @@
 
 ניתן לשנות מיקום התחלתי, תדירות ומרחק של החייזר באופן הבא:
 
+![Oscillator](https://user-images.githubusercontent.com/58264273/139947846-9a478662-10bb-436e-b216-daa4bb0ee3b0.png)
+
 </div>
 
 
