@@ -20,8 +20,13 @@ Location - המיקום ההתחלתי של החייזר במשחק.
 
 speed - מהירות הסיבוב של העיניים בציר הx
 
-האקדח של החייזר משתמש בסקריפט Disappear.
+האקדח של החייזר משתמש בסקריפט Disappear.\
+האקדח של השחקן יכול להעלם ולהופיע על ידי מקש space
 
+![Disappear](https://user-images.githubusercontent.com/58264273/139949991-8066d34d-754d-41ca-a0c4-f56409db766d.png)
+
+Is Valid - מאפשר לאקדח להופיע
+Rend - גישה ל Sprite Renderer של השחקן
 
 </div>
 
