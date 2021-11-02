@@ -15,7 +15,9 @@ Location - המיקום ההתחלתי של החייזר במשחק.
 הלב של החייזר משתמש בסקריפט שנקרא: Scale.
 
 העיניים של החייזר משתמשים בסקריפט שנקרא: Rotator.
+
 ![Rotator](https://user-images.githubusercontent.com/58264273/139948766-17ebd56a-b956-4157-9852-f3449dd5a8ac.png)
+
 speed - מהירות הסיבוב של העיניים בציר הx
 
 </div>
